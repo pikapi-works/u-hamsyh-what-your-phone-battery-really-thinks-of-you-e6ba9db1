@@ -9,6 +9,10 @@ relationship in one image. 23 words. Deterministic single line.
 """
 import os
 
+# Revision pass: cut a fourth exhibit (maps to a known address) to
+# honour the brief's one-detail rule and the 25-word cap. Sunset,
+# group chats, flashlight: leisure, conflict, and the final insult
+# of lighting the search for its own charger. 23 words, deadpan.
 ENTRY = (
     "Three percent left. You filmed a sunset, argued in two group "
     "chats, and used me as a flashlight to find my own charger."
